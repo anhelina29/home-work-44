@@ -1,7 +1,7 @@
 import { useContext } from 'react'
-import {ContextTheme, ContextLanguage} from "../context/AppContext.jsx";
+import {ContextTheme, ContextLanguage} from "../context/AppContext.js";
 
-const LanguageComponent = () => {
+function LanguageComponent() {
     const theme = useContext(ContextTheme)
     const language = useContext(ContextLanguage)
 
